@@ -347,11 +347,18 @@
             box-shadow: 0 5px 20px rgba(0,0,0,0.1);
             cursor: pointer;
             transition: all 0.3s;
+            display: block;
+            text-decoration: none;
+            color: inherit;
         }
 
         .doc-card:hover {
             transform: scale(1.05);
             box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .doc-card h4, .doc-card p {
+            color: inherit;
         }
 
         .pdf-icon {
@@ -417,6 +424,14 @@
             align-items: center;
             justify-content: center;
             font-size: 3rem;
+            overflow: hidden;
+            border: 3px solid var(--primary);
+        }
+
+        .team-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .team-name {
@@ -667,36 +682,36 @@
         <div class="container">
             <h2 class="section-title">Project Documents</h2>
             <div class="documents-grid">
-                <div class="doc-card">
+                <a href="Project Proposal Documents/OneDrive_1_26-10-2025.zip" download class="doc-card">
                     <div class="pdf-icon">📄</div>
                     <h4>Project Proposal</h4>
                     <p>Initial research proposal</p>
-                </div>
-                <div class="doc-card">
+                </a>
+                <a href="PP1/R25_050 Progress Presentation 1.pdf" download class="doc-card">
                     <div class="pdf-icon">📄</div>
-                    <h4>Status Document I</h4>
+                    <h4>Progress Presentation I</h4>
                     <p>First progress report</p>
-                </div>
-                <div class="doc-card">
+                </a>
+                <a href="PP2/R25_050 Progress Presentation 2.pdf" download class="doc-card">
                     <div class="pdf-icon">📄</div>
-                    <h4>Status Document II</h4>
+                    <h4>Progress Presentation II</h4>
                     <p>Second progress report</p>
-                </div>
-                <div class="doc-card">
+                </a>
+                <a href="Final Report/R25-050 Final Report.pdf" download class="doc-card">
                     <div class="pdf-icon">📄</div>
                     <h4>Final Report</h4>
                     <p>Complete research findings</p>
-                </div>
-                <div class="doc-card">
+                </a>
+                <a href="Research Paper/Research paperR25-50.pdf" download class="doc-card">
                     <div class="pdf-icon">📄</div>
                     <h4>Research Paper</h4>
                     <p>Published research</p>
-                </div>
-                <div class="doc-card">
+                </a>
+                <a href="PP2/R25_050 Progress Presentation 2.pdf" download class="doc-card">
                     <div class="pdf-icon">📄</div>
-                    <h4>Presentation Slides</h4>
-                    <p>Final presentation</p>
-                </div>
+                    <h4>Final Presentation</h4>
+                    <p>Final presentation slides</p>
+                </a>
             </div>
         </div>
     </section>
@@ -748,25 +763,33 @@
             <h2 class="section-title">Our Team</h2>
             <div class="team-grid">
                 <div class="team-card">
-                    <div class="team-avatar">👨‍💻</div>
+                    <div class="team-avatar">
+                        <img src="Images/142911720.jpg" alt="Wanniarachchi P.W.A.S.V" onerror="this.style.display='none'; this.parentElement.innerHTML='👨‍💻';">
+                    </div>
                     <div class="team-name">Wanniarachchi P.W.A.S.V</div>
                     <div class="team-id">IT21806940</div>
                     <div class="team-role">Team Leader | Threat Detection System</div>
                 </div>
                 <div class="team-card">
-                    <div class="team-avatar">👨‍💻</div>
+                    <div class="team-avatar">
+                        <img src="Images/Ghanarathna K.M.P.M" alt="Ghanarathna K.M.P.M" onerror="this.style.display='none'; this.parentElement.innerHTML='👨‍💻';">
+                    </div>
                     <div class="team-name">Ghanarathna K.M.P.M</div>
                     <div class="team-id">IT21807862</div>
                     <div class="team-role">Health Monitoring System</div>
                 </div>
                 <div class="team-card">
-                    <div class="team-avatar">👨‍💻</div>
+                    <div class="team-avatar">
+                        <img src="Images/Vihansith W.G.P.jpg" alt="Vihansith W.G.P" onerror="this.style.display='none'; this.parentElement.innerHTML='👨‍💻';">
+                    </div>
                     <div class="team-name">Vihansith W.G.P</div>
                     <div class="team-id">IT21817076</div>
                     <div class="team-role">Health & Nutritional Analysis</div>
                 </div>
                 <div class="team-card">
-                    <div class="team-avatar">👨‍💻</div>
+                    <div class="team-avatar">
+                        <img src="Images/Wannigama S.V.jpg" alt="Wannigama S.V" onerror="this.style.display='none'; this.parentElement.innerHTML='👨‍💻';">
+                    </div>
                     <div class="team-name">Wannigama S.V</div>
                     <div class="team-id">IT21389306</div>
                     <div class="team-role">Hive Placement System</div>

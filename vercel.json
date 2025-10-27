@@ -1,0 +1,14 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)\\.(pdf|zip)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/octet-stream"
+        }
+      ]
+    }
+  ]
+}
+
